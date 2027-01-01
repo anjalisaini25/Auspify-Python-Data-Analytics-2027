@@ -6,7 +6,5 @@ __pycache__/
 .vscode/
 *.tmp
 
-Dataset/*.csv
-Task_1_Data_Cleaning/Netflix_Cleaned.csv
 
 
